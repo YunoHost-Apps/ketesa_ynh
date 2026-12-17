@@ -7,7 +7,7 @@ name = "Ketesa"
 description.en = "Admin UI for Matrix homeservers"
 description.fr = "Interface d'administration pour serveurs Matrix"
 
-version = "1.5.2~ynh1"
+version = "1.5.3~ynh1"
 
 maintainers = ["Josué Tille"]
 
@@ -52,8 +52,8 @@ ram.runtime = "50M"
 
 [resources]
     [resources.sources.main]
-    url = "https://github.com/etkecc/ketesa/releases/download/v1.5.2/ketesa.tar.gz"
-    sha256 = "70d78b6a1f7566f54a0262b6bea2e789bb895abc93dae46f8f2da49e6cfd371c"
+    url = "https://github.com/etkecc/ketesa/releases/download/v1.5.3/ketesa.tar.gz"
+    sha256 = "8d9bf534c0d9469c66e2307f0d4449a59da19a8d3986798ab00b338439c55b6f"
 
     autoupdate.strategy = "latest_github_release"
     autoupdate.asset = "ketesa.tar.gz"
